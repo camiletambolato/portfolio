@@ -1,0 +1,627 @@
+/* ============================================================
+1. CONFIGURAÇÕES GERAIS E FUNDO AZUL EXTERNO
+   ============================================================ */
+/* Zera margens e espaçamentos em todos os elementos */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Rolagem suave quando a navegação leva para seções internas da página */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+  padding: 60px 0 120px;
+  overflow-x: hidden;
+  font-family: 'Montserrat', sans-serif;
+  position: relative;
+
+  /* Fundo jeans combinando cor sólida de apoio com textura de imagem */
+  background-color: #7c93aa;
+  background-image: url('../imagens/fundo-jeans.png');
+  background-size: cover;
+  background-position: center;
+}
+
+/* Renda branca na parte de baixo da tela */
+/* Repete a imagem de renda na horizontal sem bloquear cliques nos elementos da página */
+.renda-inferior {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 90px;
+  pointer-events: none;
+  z-index: 1;
+
+  background-image: url('../imagens/renda-base.png');
+  background-repeat: repeat-x;
+  background-size: auto 100%;
+}
+
+/* ============================================================
+2. CADERNO / CAPA MARROM CENTRAL
+   ============================================================ */
+.capa-marrom {
+  position: relative;
+  width: 900px;
+  max-width: 92vw;
+  height: 540px;
+  flex-shrink: 0;
+  border-radius: 18px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.45);
+  z-index: 2;
+  /* Escala proporcional da capa inteira para manter o visual encorpado na tela */
+  zoom: 1.18;
+  background-color: #2b1d16;
+  background-image: url('../imagens/capa.png');
+  background-size: cover;
+  background-position: center;
+}
+
+/* ============================================================
+3. PAPEL RENDADO E TIRA DE 3 FOTOS (ESQUERDA)
+   ============================================================ */
+.grupo-fotos {
+  position: absolute;
+  top: 55px;
+  left: 45px;
+  width: 240px;
+  height: 410px;
+  z-index: 3;
+}
+
+/* Camada de fundo da colagem: levemente inclinada e sem interceptar cliques */
+.papel-rendado {
+  position: absolute;
+  top: 10px;
+  left: -80px;
+  width: 380px;
+  transform: rotate(-5deg);
+  pointer-events: none;
+}
+
+/* Moldura branca que simula uma tira de fotos colada com leve inclinação e sombra */
+.tira-fotos {
+  position: absolute;
+  top: 30px;
+  left: 75px;
+  width: 118px;
+  transform: rotate(7deg);
+  background-color: #ffffff;
+  padding: 8px 8px 18px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: 4px 8px 18px rgba(0, 0, 0, 0.5);
+  z-index: 4;
+}
+
+/* Corta e enquadra cada foto no espaço padronizado sem distorcer */
+.tira-fotos img {
+  width: 100%;
+  height: 105px;
+  object-fit: cover;
+  display: block;
+}
+
+.lacinho {
+  position: absolute;
+  top: 0px;
+  left: 72px;
+  width: 95px;
+  z-index: 5;
+  pointer-events: none;
+  transform: rotate(-15deg);
+}
+
+/* ============================================================
+4. TEXTOS CENTRAIS (NOME E SUBTÍTULO)
+   ============================================================ */
+.textos-capa {
+  position: absolute;
+  top: 105px;
+  left: 295px;
+  color: #f4ebd9;
+  z-index: 4;
+}
+
+.primeiro-nome {
+  font-size: 32px;
+  letter-spacing: 8px;
+  font-weight: 400;
+  text-transform: uppercase;
+  position: relative;
+  display: inline-block;
+}
+
+/* Mistura fonte cursiva artística com tipografia limpa para criar contraste editorial */
+.sobrenome {
+  font-family: 'Alex Brush', cursive;
+  font-size: 98px;
+  font-weight: 400;
+  line-height: 0.85;
+  margin-top: 0px;
+  margin-left: 15px;
+  color: #f6eedc;
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+.subtitulo {
+  margin-top: 13px;
+  margin-left: 22px;
+  font-size: 13px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: #e6dac3;
+}
+
+/* ============================================================
+5. ELÁSTICOS HORIZONTAIS E PINGENTES (MENU)
+   ============================================================ */
+/* Controle de profundidade (z-index): este elástico fica atrás da caneta (z-index 7)... */
+.elastico-rosa {
+  position: absolute;
+  top: 335px;
+  left: -6px;
+  right: -6px;
+  height: 9px;
+  background: linear-gradient(to bottom, #f0c2d8, #c98ca8);
+  border-radius: 4px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.45);
+  z-index: 6;
+}
+
+/* ...enquanto este passa por cima da caneta (z-index 7), criando sensação real de encaixe */
+.elastico-marrom {
+  position: absolute;
+  top: 356px;
+  left: -6px;
+  right: -6px;
+  height: 9px;
+  background: linear-gradient(to bottom, #967c72, #5e4941);
+  border-radius: 4px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.55);
+  z-index: 8;
+}
+
+/* Oscila a partir do topo como um pingente pendurado ao passar o mouse */
+.pingente {
+  position: absolute;
+  top: 332px;
+  z-index: 9;
+  text-decoration: none;
+  transition: transform 0.25s ease;
+  transform-origin: top center;
+}
+
+.pingente:hover {
+  transform: rotate(-8deg) scale(1.08);
+}
+
+/* drop-shadow acompanha o contorno real do PNG transparente (diferente de box-shadow retangular) */
+.pingente img {
+  width: 58px;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.45));
+}
+
+/* Recurso avançado: gera automaticamente uma etiqueta de papelaria usando o texto do atributo "title" do link */
+.pingente::after {
+  content: attr(title);
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%) translateY(4px);
+  
+  background-color: #fbf6ee;
+  color: #7a2e32;
+  font-family: 'Courier Prime', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  padding: 5px 10px;
+  border: 1px solid #c9b7a2;
+  outline: 1px dashed #b89f87;
+  outline-offset: -3px;
+  border-radius: 4px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.45);
+
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+/* Revela e inclina levemente a etiqueta ao passar o mouse sobre o pingente */
+.pingente:hover::after {
+  opacity: 1;
+  transform: translateX(-50%) translateY(10px) rotate(8deg);
+}
+
+.p1 { left: 295px; }
+.p2 { left: 395px; }
+.p3 { left: 455px; }
+.p4 { left: 745px; }
+
+/* ============================================================
+6. OBJETOS DECORATIVOS (CLIPE, CANETA E FONE)
+   ============================================================ */
+.clipe {
+  position: absolute;
+  top: 45px;
+  right: 160px;
+  width: 115px;
+  z-index: 7;
+  pointer-events: none;
+  filter: drop-shadow(0 8px 12px rgba(0, 0, 0, 0.45));
+}
+
+/* Posicionada entre o elástico rosa e o elástico marrom para parecer presa no caderno */
+.caneta {
+  position: absolute;
+  top: 215px;
+  right: 75px;
+  width: 280px;
+  transform: rotate(-15deg);
+  z-index: 7;
+  pointer-events: none;
+  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.45));
+}
+
+.fone {
+  position: absolute;
+  top: 240px;
+  left: 375px;
+  width: 340px;
+  z-index: 10;
+  pointer-events: none;
+  filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.5));
+}
+
+.monograma-canto {
+  position: fixed;
+  bottom: 18px;
+  right: 24px;
+  font-family: 'Alex Brush', cursive;
+  font-size: 42px;
+  color: #ffd5f1;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* ============================================================
+7. FUNDO AMARELO SUAVE + FOLHA COM SEU PNG + BOTÕES SCRAPBOOK
+   ============================================================ */
+.fundo-amarelo-secao {
+  position: relative;
+  z-index: 2;
+  width: 960px;
+  max-width: 94vw;
+  padding: 54px 42px;
+  border-radius: 18px;
+  overflow: hidden;
+
+  /* Combina brilho suave radial no canto superior esquerdo com um degradê vertical de papel antigo */
+  background-color: #efe5bd;
+  background-image:
+    radial-gradient(circle at top left, rgba(255, 252, 238, 0.78), transparent 55%),
+    linear-gradient(180deg, #f3e9c4 0%, #e7d8a6 100%);
+  box-shadow: 0 22px 45px rgba(0, 0, 0, 0.35);
+  zoom: 1.11;
+}
+
+/* "isolation: isolate" cria um contexto próprio de camadas para a textura rasgada ficar só atrás do texto */
+.folha-papel {
+  position: relative;
+  width: 100%;
+  padding: 48px 54px 62px;
+  isolation: isolate;
+  filter: drop-shadow(0 8px 14px rgba(43, 29, 22, 0.18));
+}
+
+.folha-papel > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Estica a imagem de papel rasgado atrás do bloco para acompanhar o tamanho da folha */
+.folha-papel::before {
+  content: "";
+  position: absolute;
+  top: -320px;
+  left: 0;
+  right: 0;
+  height: 1080px;
+  background: url('../imagens/papel-rasgado.png') bottom center / 100% 100% no-repeat;
+  z-index: 0;
+  pointer-events: none;
+}
+
+
+.titulo-cursivo {
+  display: block;
+  font-family: 'Alex Brush', cursive;
+  font-size: 46px;
+  line-height: 0.9;
+  color: #7a2e32;
+}
+
+.titulo-impresso {
+  margin-top: 4px;
+  margin-bottom: 18px;
+  font-family: 'Courier Prime', monospace;
+  font-size: 24px;
+  letter-spacing: 2px;
+  color: #7a2e32;
+}
+
+.texto-maquina {
+  font-family: 'Courier Prime', monospace;
+  font-size: 14px;
+  line-height: 1.75;
+  color: #8c3b3f;
+  margin-bottom: 16px;
+}
+
+/* Organiza os botões em linha e permite quebrem de linha automaticamente em telas menores */
+.botoes-scrapbook {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 26px;
+  align-items: center;
+}
+
+/* Etiqueta costurada: usa borda sólida externa e contorno pontilhado interno deslocado */
+.btn-etiqueta {
+  display: inline-block;
+  padding: 10px 18px;
+  background-color: #fbf6ee;
+  color: #7a2e32;
+  font-family: 'Courier Prime', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 1px solid #c9b7a2;
+  outline: 1px dashed #b89f87;
+  outline-offset: -4px;
+  border-radius: 3px;
+  box-shadow: 2px 4px 10px rgba(43, 29, 22, 0.16);
+  transform: rotate(-1.5deg);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.btn-etiqueta:hover {
+  transform: rotate(0deg) translateY(-2px);
+  box-shadow: 4px 7px 14px rgba(43, 29, 22, 0.25);
+}
+
+.btn-papel-rasgado {
+  position: relative;
+  display: inline-block;
+  padding: 11px 20px;
+  background-color: #dce4ec;
+  color: #2b1d16;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 2px;
+  box-shadow: 2px 5px 12px rgba(0, 0, 0, 0.18);
+  transform: rotate(1.5deg);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+/* Cria uma tira de "fita adesiva" translúcida no topo do botão */
+.btn-papel-rasgado::before {
+  content: "";
+  position: absolute;
+  top: -7px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-3deg);
+  width: 44px;
+  height: 13px;
+  background-color: rgba(235, 168, 198, 0.78);
+}
+
+.btn-papel-rasgado:hover {
+  transform: rotate(0deg) translateY(-2px);
+  box-shadow: 4px 8px 16px rgba(0, 0, 0, 0.25);
+}
+
+.btn-selo-vinho {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #7a2e32;
+  color: #f6eedc;
+  font-family: 'Courier Prime', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 1.5px solid #591f22;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(122, 46, 50, 0.28);
+  cursor: pointer;
+  transition: transform 0.22s ease, background-color 0.22s ease;
+}
+
+.btn-selo-vinho:hover {
+  background-color: #91383d;
+  transform: translateY(-2px);
+}
+
+/* ============================================================
+8. CONFIGURAÇÃO DE IMPRESSÃO / EXPORTAR PDF
+   ============================================================ */
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  body {
+    padding: 20px 0;
+    gap: 30px;
+  }
+
+  /* Evita que a capa ou a seção amarela sejam cortadas no meio de uma folha na impressão */
+  .capa-marrom,
+  .fundo-amarelo-secao {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  /* Esconde os botões de ação no PDF/impressão para deixar o documento limpo */
+  .botoes-scrapbook {
+    display: none;
+  }
+}
+
+/* ============================================================
+9. RESPONSIVO PARA CELULAR
+   ============================================================ */
+/* Adapta proporções, tamanhos e posições da colagem para caber bem em telas de celular */
+@media (max-width: 768px) {
+  .fundo-amarelo-secao {
+    padding: 32px 16px;
+  }
+
+  .folha-papel {
+    padding: 42px 26px 46px;
+  }
+
+  .capa-marrom {
+    height: 620px;
+  }
+
+  .grupo-fotos {
+    transform: scale(0.75);
+    transform-origin: top left;
+    left: 15px;
+    top: 20px;
+  }
+
+  .textos-capa {
+    left: 185px;
+    top: 65px;
+  }
+
+  .primeiro-nome { font-size: 20px; letter-spacing: 4px; }
+  .sobrenome { font-size: 62px; }
+  .subtitulo { font-size: 10px; letter-spacing: 2px; }
+  .clipe { width: 75px; right: 20px; top: 20px; }
+  .caneta { width: 75px; right: 20px; top: 270px; }
+  .fone { width: 150px; left: 160px; top: 320px; }
+  .p1 { left: 40px; }
+  .p2 { left: 115px; }
+  .p3 { left: 185px; }
+  .p4 { left: 260px; }
+}
+
+/* Mantém a área extra de impressão oculta na navegação normal */
+#area-print-extras {
+  display: none;
+}
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .botoes-scrapbook {
+    display: none !important;
+  }
+
+  /* Revela as páginas extras montadas pelo script apenas na hora de imprimir/exportar PDF */
+  #area-print-extras {
+    display: block !important;
+    width: 100%;
+  }
+
+  /* Cada página extra começa em uma nova folha para não embolar com a capa */
+  .quadro-print-extra {
+    display: block;
+    width: 100%;
+    min-height: 100vh;
+    border: none;
+    page-break-before: always;
+    break-before: page;
+  }
+}
+
+/* ===== BARRA DE NAVEGAÇÃO ===== */
+.navbar-portfolio {
+  position: sticky;
+  top: 14px;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  padding: 0 16px;
+}
+
+.navbar-portfolio nav {
+  background-color: #fcf7ee;
+  border: 1.5px dashed #8c6249;
+  border-radius: 999px;
+  padding: 10px 26px;
+  box-shadow: 0 4px 12px rgba(58, 35, 22, 0.25);
+}
+
+.nav-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+}
+
+.nav-link {
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: #4a2c1d;
+  padding: 4px 10px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.nav-link:hover {
+  background-color: #f3d6df;
+  color: #7a2339;
+  transform: translateY(-1px);
+}
+
+.nav-divisor {
+  color: #b56576;
+  font-size: 0.85rem;
+  user-select: none;
+}
+
+/* Esconde a barra na hora de exportar/imprimir o PDF */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

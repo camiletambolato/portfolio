@@ -1,0 +1,786 @@
+/* ============================================================
+   FUNDO AZUL EXTERNO + CENTRALIZAÇÃO DO QUADRO AMARELO
+   ============================================================ */
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 48px 16px 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #91a9c0;
+  /* Se o CSS estiver em /css/estilo.css e a pasta /imagens estiver ao lado de /css: */
+  background-image: url('../imagens/fundo-jeans.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  /* Exemplo para quando for colocar a imagem:
+  background-image: url('../imagens/fundo-jeans.png');
+  background-size: cover;
+  background-position: center;
+  */
+}
+
+/* ============================================================
+   PÁGINA SOBRE MIM - PALETA SCRAPBOOK + COLAGENS TEMÁTICAS
+   ============================================================ */
+.container-sobre {
+  position: relative;
+  z-index: 2;
+  width: 1080px;
+  max-width: 95vw;
+  margin: 0 auto;
+  padding: 38px 34px 44px;
+  border-radius: 18px;
+  /* Combina luz suave no topo esquerdo com degradê em tom de papel envelhecido */
+  background-color: #efe5bd;
+  background-image:
+    radial-gradient(circle at top left, rgba(255, 252, 238, 0.85), transparent 55%),
+    linear-gradient(180deg, #f3e9c4 0%, #e7d8a6 100%);
+  box-shadow: 0 22px 45px rgba(0, 0, 0, 0.35);
+}
+
+/* Cabeçalho */
+.cabecalho-sobre {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 26px;
+}
+
+.btn-voltar {
+  align-self: flex-start;
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: #2b1d16;
+  color: #f6eedc;
+  font-family: 'Courier Prime', monospace;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 4px;
+  box-shadow: 0 4px 10px rgba(43, 29, 22, 0.25);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-voltar:hover {
+  background-color: #463126;
+  transform: translateX(-3px);
+}
+
+/* Cartão de bio com padrão pontilhado feito via gradiente radial repetido */
+.bloco-bio {
+  background-color: #fbf8f1;
+  background-image: radial-gradient(#dcd3c4 1px, transparent 1px);
+  background-size: 16px 16px;
+  padding: 24px 30px;
+  border-radius: 6px;
+  border: 1px solid #dfd3be;
+  box-shadow: 0 6px 16px rgba(43, 29, 22, 0.08);
+}
+
+.titulo-cursivo{
+  font-family: 'Alex Brush', cursive;
+  font-size: 28px;
+  color: #7a2e32;
+  margin-bottom: 6px;
+}
+
+.titulo-impresso {
+  margin-top: 4px;
+  margin-bottom: 18px;
+  font-family: 'Courier Prime', monospace;
+  font-size: 34px;
+  letter-spacing: 2px;
+  color: #7a2e32;
+}
+
+.texto-maquina {
+  font-family: 'Courier Prime', monospace;
+  font-size: 14px;
+  line-height: 1.75;
+  color: #8c3b3f;
+  margin-bottom: 16px;
+}
+
+/* ============================================================
+   GRADE DAS 3 COLUNAS COM TOPO PADRONIZADO
+   ============================================================ */
+/* Divide a área interativa em três colunas iguais de mesma altura */
+.grade-tres-colunas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  align-items: stretch;
+}
+
+.coluna-aba {
+  background-color: #fbf8f2;
+  border: 1.5px solid #d4c3a8;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 10px 22px rgba(43, 29, 22, 0.12);
+}
+
+/* Cabeçalho idêntico nas 3 colunas */
+.topo-coluna-padrao {
+  background-color: #2b1d16;
+  color: #f6eedc;
+  padding: 16px 14px;
+  text-align: center;
+  border-bottom: 4px solid #f0c2d8;
+  height: 98px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.etiqueta-aba {
+  font-family: 'Courier Prime', monospace;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #f0c2d8;
+  margin-bottom: 3px;
+}
+
+.titulo-coluna {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #f6eedc;
+}
+
+.sub-coluna {
+  font-family: 'Alex Brush', cursive;
+  font-size: 22px;
+  color: #e6dac3;
+  line-height: 1;
+  margin-top: 2px;
+}
+
+/* Área interna de cada colagem */
+.palco-colagem {
+  position: relative;
+  flex: 1;
+  min-height: 365px;
+  padding: 16px 12px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rodape-colagem {
+  font-family: 'Courier Prime', monospace;
+  font-size: 10.5px;
+  color: #6e5a4f;
+  text-align: center;
+  margin-top: auto;
+  width: 100%;
+  z-index: 8;
+}
+
+/* ============================================================
+1. COLUNA FILMES: COLAGEM DE TVs RETRÔ
+   ============================================================ */
+/* Fundo xadrez suave construído apenas com dois gradientes lineares cruzados */
+.palco-tvs {
+  background-color: #faf6ee;
+  background-image:
+    linear-gradient(90deg, rgba(220, 228, 236, 0.35) 50%, transparent 50%),
+    linear-gradient(rgba(240, 194, 216, 0.25) 50%, transparent 50%);
+  background-size: 28px 28px;
+}
+
+.adesivo-cozy {
+  position: absolute;
+  top: 12px;
+  left: 14px;
+  background-color: #e6dfd5;
+  color: #7a6b63;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 12px;
+  transform: rotate(-6deg);
+}
+
+.tv-card {
+  position: absolute;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.22s ease, z-index 0s;
+}
+
+/* Ao passar o mouse ou selecionar, endireita a TV, aumenta o tamanho e traz para a frente */
+.tv-card:hover,
+.tv-card.ativo {
+  transform: scale(1.09) rotate(0deg) !important;
+  z-index: 10;
+}
+
+/* Corpo da TV retrô modelado no CSS com gabinete, tela e painel lateral */
+.tv-retro {
+  width: 112px;
+  height: 76px;
+  background: linear-gradient(145deg, #4b3429, #2b1d16);
+  border: 2px solid #1f140f;
+  border-radius: 9px;
+  padding: 6px;
+  display: flex;
+  gap: 5px;
+  box-shadow: 3px 6px 12px rgba(43, 29, 22, 0.35);
+}
+
+/* Destaque visual com anel rosa claro ao redor da TV ativa */
+.tv-card.ativo .tv-retro {
+  border-color: #7a2e32;
+  box-shadow: 0 0 0 3px #f0c2d8, 4px 8px 14px rgba(122, 46, 50, 0.35);
+}
+
+.tv-tela {
+  flex: 1;
+  height: 100%;
+  background: radial-gradient(circle, #e9eef3, #b8c5d1);
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.45);
+}
+
+.tv-tela img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.tv-painel {
+  width: 16px;
+  background-color: #6b5347;
+  border-radius: 4px;
+  padding: 5px 2px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tv-painel .dial {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: #f6eedc;
+  border: 1.5px solid #2b1d16;
+}
+
+/* Grade de alto-falante da TV feita com listras horizontais repetidas */
+.tv-painel .grade {
+  width: 10px;
+  height: 18px;
+  background: repeating-linear-gradient(
+    to bottom,
+    #2b1d16 0px,
+    #2b1d16 2px,
+    transparent 2px,
+    transparent 4px
+  );
+}
+
+/* Etiqueta sobreposta na base da TV imitando um adesivo */
+.tag-filme {
+  margin-top: -6px;
+  background-color: #9ab0c4;
+  color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 9.5px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border: 1.5px solid #ffffff;
+  border-radius: 3px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+  white-space: nowrap;
+}
+
+.tv-card.ativo .tag-filme {
+  background-color: #7a2e32;
+}
+
+/* Posicionamento em colagem das 5 TVs */
+.tv-1 { top: 34px;  right: 18px; transform: rotate(-6deg); z-index: 3; }
+.tv-2 { top: 102px; left: 16px;  transform: rotate(4deg);  z-index: 4; }
+.tv-3 { top: 142px; right: 14px; transform: rotate(6deg);  z-index: 5; }
+.tv-4 { top: 215px; left: 18px;  transform: rotate(-3deg); z-index: 6; }
+.tv-5 { top: 232px; right: 16px; transform: rotate(2deg);  z-index: 4; }
+
+/* ============================================================
+2. COLUNA LIVROS: CESTA ARAMADA COM LIVROS POR CIMA
+   ============================================================ */
+.palco-cesta {
+  background-color: #f6f2ea;
+  background-image: radial-gradient(#dcd2c2 1px, transparent 1px);
+  background-size: 14px 14px;
+  padding-top: 26px;
+}
+
+.cesta-aramada {
+  position: relative;
+  width: 276px;
+  height: 235px;
+  margin-top: 14px;
+  border: 4px solid #6e6864;
+  border-radius: 10px 10px 22px 22px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.45), rgba(225, 216, 201, 0.65));
+  box-shadow:
+    inset 0 4px 10px rgba(43, 29, 22, 0.15),
+    0 10px 18px rgba(43, 29, 22, 0.18);
+}
+
+/* Alças laterais da cesta */
+.cesta-alca-esq,
+.cesta-alca-dir {
+  position: absolute;
+  top: -12px;
+  width: 58px;
+  height: 14px;
+  border: 3.5px solid #595350;
+  border-bottom: none;
+  border-radius: 10px 10px 0 0;
+  z-index: 1;
+}
+
+.cesta-alca-esq { left: 16px; }
+.cesta-alca-dir { right: 16px; }
+
+/* Malha aramada desenhada no fundo da cesta com grades verticais e horizontais */
+.cesta-grades {
+  position: absolute;
+  inset: 0;
+  border-radius: 6px 6px 18px 18px;
+  pointer-events: none;
+  z-index: 1;
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      transparent 0px,
+      transparent 28px,
+      rgba(95, 89, 85, 0.55) 28px,
+      rgba(95, 89, 85, 0.55) 31px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent 0px,
+      transparent 36px,
+      rgba(95, 89, 85, 0.55) 36px,
+      rgba(95, 89, 85, 0.55) 39px
+    );
+}
+
+.cesta-borda-frente {
+  position: absolute;
+  top: 16px;
+  left: -4px;
+  right: -4px;
+  height: 5px;
+  background-color: #595350;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Livros inclinados por cima da cesta */
+.livro-cesta {
+  position: absolute;
+  width: 68px;
+  height: 98px;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.22s ease;
+}
+
+/* Ao passar o mouse ou selecionar, "levanta" o livro da cesta e endireita a capa */
+.livro-cesta:hover,
+.livro-cesta.ativo {
+  transform: translateY(-10px) scale(1.12) rotate(0deg) !important;
+  z-index: 12 !important;
+}
+
+.livro-capa {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background-color: #dce4ec;
+  border: 1.5px solid #ffffff;
+  border-radius: 2px 5px 5px 2px;
+  box-shadow: 2px 5px 10px rgba(43, 29, 22, 0.32);
+  overflow: hidden;
+  padding: 0;
+}
+
+.livro-capa img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none;
+  object-fit: cover;
+  display: block;
+  z-index: 3;
+}
+
+.livro-cesta.ativo .livro-capa {
+  box-shadow: 0 0 0 3px #7a2e32, 3px 8px 14px rgba(122, 46, 50, 0.35);
+}
+
+.livro-capa img {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.livro-fallback {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Courier Prime', monospace;
+  font-size: 9px;
+  font-weight: 700;
+  color: #2b1d16;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.badge-num {
+  position: absolute;
+  z-index: 5;
+  background-color: #b47b84;
+  color: #ffffff;
+  font-family: 'Courier Prime', monospace;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 2px 5px;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+.livro-cesta.ativo .badge-num {
+  background-color: #7a2e32;
+}
+
+/* Posições dos selos numerados nos cantos de cada livro */
+.lv-1 .badge-num { top: -8px; left: 50%; transform: translateX(-50%); }
+.lv-2 .badge-num { top: 22px; right: -8px; }
+.lv-3 .badge-num { top: -8px; left: 50%; transform: translateX(-50%); }
+.lv-4 .badge-num { top: 28px; left: -9px; }
+.lv-5 .badge-num { bottom: -6px; left: -6px; }
+.lv-6 .badge-num { top: -8px; left: 12px; }
+
+/* Posições dos 6 livros por cima da cesta (z-index >= 2) */
+.lv-1 { top: -10px; left: 14px;  transform: rotate(-11deg); z-index: 3; }
+.lv-2 { top: -6px;  left: 98px;  transform: rotate(18deg);  z-index: 2; }
+.lv-3 { top: -10px; right: 14px; transform: rotate(12deg);  z-index: 3; }
+.lv-4 { bottom: 8px; left: 16px; transform: rotate(15deg);  z-index: 5; }
+.lv-5 { bottom: 14px; left: 98px; transform: rotate(-9deg); z-index: 6; }
+.lv-6 { bottom: 8px; right: 16px; transform: rotate(-16deg); z-index: 5; }
+
+.indice-livros {
+  font-family: 'Courier Prime', monospace;
+  font-size: 9.5px;
+  line-height: 1.45;
+  color: #2b1d16;
+  text-align: center;
+  margin-top: 14px;
+  padding: 0 4px;
+}
+
+/* ============================================================
+3. COLUNA MÚSICAS: DISCO DE VINIL COM ÁLBUNS
+   ============================================================ */
+.palco-vinil {
+  background: radial-gradient(circle at center, #ffffff 0%, #f7e4e5 100%);
+  color: #f6eedc;
+}
+
+.palco-vinil .rodape-colagem {
+  color: #f0c2d8;
+}
+
+.selo-247 {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: #f6eedc;
+  letter-spacing: 1px;
+}
+
+/* Disco circular escuro modelado no CSS */
+.vinil-gigante {
+  position: relative;
+  width: 266px;
+  height: 266px;
+  margin-top: 18px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #2a2422 0%, #141110 70%, #090808 100%);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Sulcos concêntricos do disco criados com gradiente radial repetido */
+.vinil-sulcos {
+  position: absolute;
+  inset: 10px;
+  border-radius: 50%;
+  background: repeating-radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.05) 0px,
+    rgba(255, 255, 255, 0.05) 1px,
+    transparent 1px,
+    transparent 5px
+  );
+  pointer-events: none;
+}
+
+/* Rótulo central do disco */
+.vinil-miolo {
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #8a6240 0%, #4b3321 100%);
+  border: 3px solid #d7c3a3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.6);
+}
+
+.vinil-furo {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: #2b1d16;
+  border: 2px solid #f6eedc;
+}
+
+/* Capas quadradas dos álbuns sobre o vinil */
+.album-vinil {
+  position: absolute;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.22s ease;
+  z-index: 4;
+}
+
+.album-vinil:hover,
+.album-vinil.ativo {
+  transform: scale(1.13) !important;
+  z-index: 12;
+}
+
+.album-capa {
+  width: 58px;
+  height: 58px;
+  background-color: #f6eedc;
+  border-width: 2.5px;
+  border-style: solid;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.55);
+  overflow: hidden;
+}
+
+.album-vinil.ativo .album-capa {
+  box-shadow: 0 0 0 3px #f0c2d8, 0 8px 16px rgba(0, 0, 0, 0.7);
+}
+
+.borda-rosa  { border-color: #f0c2d8; }
+.borda-azul  { border-color: #9ab0c4; }
+.borda-creme { border-color: #efe5bd; }
+.borda-vinho { border-color: #d9828b; }
+
+.album-capa img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.etiqueta-musica {
+  margin-top: -5px;
+  background-color: #ffffff;
+  color: #1f140f;
+  font-family: 'Courier Prime', monospace;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 1.5px 6px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.45);
+  white-space: nowrap;
+}
+
+.album-vinil.ativo .etiqueta-musica {
+  background-color: #f0c2d8;
+}
+
+/* Distribuição das 5 capas ao redor do disco de vinil */
+.al-1 { top: -8px;   left: 89px; }
+.al-2 { top: 78px;   left: 6px;   }
+.al-3 { top: 78px;   right: 4px;  }
+.al-4 { bottom: 14px; left: 26px; }
+.al-5 { bottom: 14px; right: 26px;}
+
+/* ============================================================
+   QUADRO DE DETALHES EMBAIXO
+   ============================================================ */
+.quadro-detalhes {
+  margin-top: 24px;
+  background-color: #fbf8f1;
+  border: 1.5px solid #cbb89d;
+  outline: 1px dashed #b89f87;
+  outline-offset: -6px;
+  border-radius: 12px;
+  padding: 24px 28px;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  box-shadow: 0 10px 24px rgba(43, 29, 22, 0.14);
+}
+
+/* Aplica a animação de entrada sempre que essa classe é reativada pelo script */
+.quadro-detalhes.animar-troca {
+  animation: aparecerSuave 0.25s ease;
+}
+
+@keyframes aparecerSuave {
+  from { opacity: 0.55; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.detalhes-midia {
+  position: relative;
+  flex-shrink: 0;
+  background-color: #e5dccb;
+  border: 3px solid #2b1d16;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 4px 6px 14px rgba(43, 29, 22, 0.22);
+}
+
+/* Molduras dinâmicas que mudam de formato conforme o item clicado */
+.detalhes-midia.proporcao-tv {
+  width: 210px;
+  height: 135px;
+}
+
+.detalhes-midia.proporcao-livro {
+  width: 110px;
+  height: 158px;
+}
+
+.detalhes-midia.proporcao-album {
+  width: 145px;
+  height: 145px;
+}
+
+.detalhes-midia img {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.placeholder-midia {
+  position: absolute;
+  z-index: 1;
+  font-family: 'Courier Prime', monospace;
+  font-size: 11px;
+  color: #6e5a4f;
+  text-transform: uppercase;
+}
+
+.detalhes-conteudo {
+  flex: 1;
+}
+
+.detalhes-categoria {
+  display: inline-block;
+  padding: 3px 10px;
+  background-color: #f0c2d8;
+  color: #2b1d16;
+  font-family: 'Courier Prime', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  border-radius: 3px;
+  margin-bottom: 8px;
+}
+
+.detalhes-titulo {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #7a2e32;
+  margin-bottom: 4px;
+}
+
+.detalhes-subtitulo {
+  font-family: 'Courier Prime', monospace;
+  font-size: 13px;
+  color: #6e5a4f;
+  margin-bottom: 12px;
+}
+
+.detalhes-texto {
+  font-family: 'Courier Prime', monospace;
+  font-size: 14px;
+  line-height: 1.65;
+  color: #2b1d16;
+}
+
+/* ============================================================
+   RESPONSIVO PARA CELULAR
+   ============================================================ */
+@media (max-width: 960px) {
+  .grade-tres-colunas {
+    grid-template-columns: 1fr;
+    max-width: 380px;
+    margin: 0 auto;
+  }
+
+  .quadro-detalhes {
+    flex-direction: column;
+    text-align: center;
+  }
+}

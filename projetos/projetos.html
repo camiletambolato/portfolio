@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meus Projetos | Camile Tambolato</title>
+  <link rel="stylesheet" href="../projetos/projetos.css">
+  <link rel="stylesheet" href="../projetos/projetos.css">
+  <!-- FavIcon -->
+  <link rel="icon" type="image/png" href="/favicon_io/favicon-32x32.png">
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Courier+Prime:wght@400;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Renda branca no rodapé da tela -->
+  <div class="renda-inferior"></div>
+
+  <main class="container-projetos">
+
+    <!-- Barra superior com botão voltar -->
+    <header class="topo-projetos">
+      <a href="/index.html" class="btn-voltar-capa">← Voltar à Capa</a>
+      <span class="etiqueta-arquivo">ARQUIVO DE PROJETOS • 2026</span>
+    </header>
+
+    <!-- Introdução dentro do quadro creme -->
+    <section class="introducao-projetos">
+      <h1 class="titulo-intro">Meus Projetos</h1>
+      <p class="texto-intro">
+        Bem-vindo ao meu arquivo de ideias! Nas pastas abaixo, você encontra projetos que criei para experimentar layouts, funcionalidades e estética visual. Logo depois, reuni também alguns cursos complementares que ampliam meu repertório técnico e profissional no dia a dia.
+      </p>
+    </section>
+
+    <!-- ============================================================
+         FICHÁRIO DE PASTAS VERTICAIS SOBREPOSTAS
+         ============================================================ -->
+    <!-- Recurso visual/interativo central: simula um fichário físico com abas que alternam qual pasta fica em destaque -->
+    <section class="fichario-container" aria-label="Fichário de Projetos">
+
+      <!-- LOMBADA / CAPA ESQUERDA DO FICHÁRIO -->
+      <div class="capa-fichario">
+        <span class="marca-canto">Camile</span>
+        <div class="titulo-vertical-capa">
+          <span class="cursivo-grande">meus projetos</span>
+          <span class="sub-vertical">PORTFÓLIO</span>
+        </div>
+        <span class="dica-clique">clique nas abas →</span>
+      </div>
+
+      <!-- PASTA 01 (Aberta por padrão) -->
+      <article class="pasta-aba tom-rosa-claro aberta" data-pasta="1">
+        <!-- Botão de aba com estado de acessibilidade (aria-expanded) indicando se a pasta está aberta ou fechada -->
+        <button type="button" class="orelha-aba" aria-expanded="true">
+          <span class="texto-orelha">01 • Portfólio Scrapbook</span>
+        </button>
+
+        <div class="conteudo-pasta">
+          <div class="cabecalho-projeto">
+            <span class="tag-categoria">Web Design &amp; Front-end</span>
+            <h2 class="nome-projeto">Portfólio Interativo Scrapbook</h2>
+          </div>
+
+          <div class="previa-projeto">
+            <!-- Tratamento de imagem quebrada: se a prévia não carregar, esconde o img para não deixar ícone quebrado feio -->
+            <img src="/imagens/projeto-portfolio.png" alt="Prévia do Portfólio Scrapbook" onerror="this.style.display='none'">
+            <span class="placeholder-previa">Adicione a imagem em imagens/projetos/projeto1.jpg</span>
+          </div>
+
+          <p class="descricao-projeto">
+            Desenvolvimento do meu portfólio pessoal inspirado em cadernos de colagem, texturas de papel rasgado, elásticos e pingentes clicáveis, unindo estética artesanal com código limpo.
+          </p>
+
+          <div class="rodape-projeto">
+            <div class="tecnologias">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <a href="/index.html" class="btn-ver-projeto">Ver Projeto ✦</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PASTA 02 -->
+      <article class="pasta-aba tom-creme" data-pasta="2">
+        <button type="button" class="orelha-aba" aria-expanded="false">
+          <span class="texto-orelha">02 • Website de Receitas</span>
+        </button>
+
+        <div class="conteudo-pasta">
+          <div class="cabecalho-projeto">
+            <span class="tag-categoria">Web Design &amp; Front-end</span>
+            <h2 class="nome-projeto">Website de Receitas</h2>
+          </div>
+
+          <div class="previa-projeto">
+            <img src="/imagens/projeto-amma.png" alt="Prévia do Projeto 2" onerror="this.style.display='none'">
+            <span class="placeholder-previa">Adicione a imagem em imagens/projetos/projeto2.jpg</span>
+          </div>
+
+          <p class="descricao-projeto">
+            Aplicação web com estética caseira e artesanal para gerenciar receitas culinárias, permitindo criar, visualizar, editar e excluir pratos (CRUD completo) com interface acolhedora.
+          </p>
+
+          <div class="rodape-projeto">
+            <div class="tecnologias">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <a href="https://github.com/anavitoriauribe/projeto-amma" class="btn-ver-projeto">Ver Detalhes ✦</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PASTA 03 -->
+      <article class="pasta-aba tom-azul-suave" data-pasta="3">
+        <button type="button" class="orelha-aba" aria-expanded="false">
+          <span class="texto-orelha">03 • Salão de Beleza</span>
+        </button>
+
+        <div class="conteudo-pasta">
+          <div class="cabecalho-projeto">
+            <span class="tag-categoria">Desenvolvimento Web</span>
+            <h2 class="nome-projeto">Nome do Projeto 03</h2>
+          </div>
+
+          <div class="previa-projeto">
+            <img src="/imagens/projeto-bloom.png" alt="Prévia do Projeto 3" onerror="this.style.display='none'">
+            <span class="placeholder-previa">Adicione a imagem em imagens/projetos/projeto3.jpg</span>
+          </div>
+
+          <p class="descricao-projeto">
+            Interface visual (front-end) de um site para salão de beleza, contendo as páginas de Início, Serviços e Quem Somos, com foco em design responsivo e experiência do usuário.
+          </p>
+
+          <div class="rodape-projeto">
+            <div class="tecnologias">
+              <span>HTML</span>
+              <span>CSS</span>
+            </div>
+            <a href="https://github.com/camiletambolato/catalogo" class="btn-ver-projeto">Ver Projeto ✦</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PASTA 04 -->
+      <article class="pasta-aba tom-rosa-claro" data-pasta="4">
+        <button type="button" class="orelha-aba" aria-expanded="false">
+          <span class="texto-orelha">04 • Decami Wear</span>
+        </button>
+
+        <div class="conteudo-pasta">
+          <div class="cabecalho-projeto">
+            <span class="tag-categoria">Desenvolvimento Web</span>
+            <h2 class="nome-projeto">Decami</h2>
+          </div>
+
+          <div class="previa-projeto">
+            <img src="/imagens/projeto-decami.png" alt="Prévia do Projeto 4" onerror="this.style.display='none'">
+            <span class="placeholder-previa">Adicione a imagem em imagens/projetos/projeto4.jpg</span>
+          </div>
+
+          <p class="descricao-projeto">
+            Página de loja de moda (roupas, bolsas e acessórios) feita em HTML puro sem CSS, criada nos primeiros estudos de desenvolvimento web antes de aprender estilização.
+          </p>
+
+          <div class="rodape-projeto">
+            <div class="tecnologias">
+              <span>HTML</span>
+            </div>
+            <a href="https://github.com/camiletambolato/S4_R1_AT1" class="btn-ver-projeto">Ver Projeto ✦</a>
+          </div>
+        </div>
+      </article>
+        
+    </section>
+
+  </main>
+
+  <script>
+    // Comportamento de "fichário/acordeão exclusivo": ao clicar na aba de uma pasta,
+    // fecha as demais e abre apenas a escolhida, mantendo a leitura limpa sem empilhar tudo aberto.
+    const pastas = document.querySelectorAll('.pasta-aba');
+
+    pastas.forEach(pasta => {
+      const botao = pasta.querySelector('.orelha-aba');
+
+      botao.addEventListener('click', () => {
+        pastas.forEach(p => {
+          p.classList.remove('aberta');
+          p.querySelector('.orelha-aba').setAttribute('aria-expanded', 'false');
+        });
+
+        pasta.classList.add('aberta');
+        botao.setAttribute('aria-expanded', 'true');
+      });
+    });
+  </script>
+
+  <!-- Segunda parte da página: reúne cursos complementares em grade para mostrar evolução além dos projetos -->
+  <section class="quadro-cursos" aria-label="Cursos Complementares">
+      <div class="fita-decorativa" aria-hidden="true"></div>
+
+      <header class="cabecalho-cursos">
+        <span class="subtitulo-cursos">FORMAÇÃO &amp; APRENDIZADO</span>
+        <h2 class="titulo-cursos">Cursos Complementares</h2>
+      </header>
+
+      <div class="grade-cursos">
+
+        <!-- CARD CURSO 01 -->
+        <article class="card-curso">
+          <div class="topo-card-curso">
+            <span class="instituicao-curso">SENAI • 2026</span>
+            <span class="carga-horaria">20h</span>
+          </div>
+          <h3 class="nome-curso">Excel Básico</h3>
+          <p class="resumo-curso">
+            Curso prático de 20 horas focado no uso das principais funções do Excel, fórmulas e ferramentas essenciais para resolver cálculos e problemas básicos do dia a dia com agilidade.
+          </p>
+          <span class="selo-concluido">✦ Concluído</span>
+        </article>
+
+        <!-- CARD CURSO 02 -->
+        <article class="card-curso">
+          <div class="topo-card-curso">
+            <span class="instituicao-curso">SENAI • 2026</span>
+            <span class="carga-horaria"></span>
+          </div>
+          <h3 class="nome-curso">Segurança no Trabalho</h3>
+          <p class="resumo-curso">
+            Curso sobre Segurança do Trabalho, abordando conceitos de acidentes, causas mais comuns, uso de EPC e EPI, CIPA, mapa de riscos e cuidados práticos de prevenção.
+          </p>
+          <span class="selo-concluido">✦ Concluído</span>
+        </article>
+
+        <!-- CARD CURSO 03 -->
+        <article class="card-curso">
+          <div class="topo-card-curso">
+            <span class="instituicao-curso">SENAI • 2026</span>
+            <span class="carga-horaria"></span>
+          </div>
+          <h3 class="nome-curso">Fundamentos da Inteligência Artificial</h3>
+          <p class="resumo-curso">
+            Curso sobre os fundamentos da Inteligência Artificial, explorando conceitos essenciais, aplicações práticas na indústria e experimentação de ferramentas de IA.
+          </p>
+          <span class="selo-concluido">✦ Concluído</span>
+        </article>
+
+        <!-- CARD CURSO 04 -->
+        <article class="card-curso">
+          <div class="topo-card-curso">
+            <span class="instituicao-curso">SENAI • 2026</span>
+            <span class="carga-horaria">4h</span>
+          </div>
+          <h3 class="nome-curso">Ética na Inteligência Artificial</h3>
+          <p class="resumo-curso">
+            Curso de 4 horas sobre Ética na Inteligência Artificial, explorando os impactos sociais da tecnologia, desafios, oportunidades e os pilares do uso responsável.
+          </p>
+          <span class="selo-concluido">✦ Concluído</span>
+        </article>
+
+        <!-- CARD CURSO 05 -->
+        <article class="card-curso">
+          <div class="topo-card-curso">
+            <span class="instituicao-curso">SENAI • 2026</span>
+            <span class="carga-horaria">4h</span>
+          </div>
+          <h3 class="nome-curso">Segurança Cibernética</h3>
+          <p class="resumo-curso">
+            Curso de 4 horas focado na identificação de riscos em ambientes digitais e na aplicação de práticas e normas de segurança para proteção de dados.
+          </p>
+          <span class="selo-concluido">✦ Concluído</span>
+        </article>
+
+        <!-- CARD CURSO 06 -->
+        <article class="card-curso">
+          <div class="topo-card-curso">
+            <span class="instituicao-curso">SENAI • 2026</span>
+            <span class="carga-horaria">4h</span>
+          </div>
+          <h3 class="nome-curso">Fundamentos e Ações da Economia Circular</h3>
+          <p class="resumo-curso">
+            Curso sobre Economia Circular, abordando princípios, motivadores, ciclos técnicos e biológicos, implementação prática e pensamento sistêmico.
+          </p>
+          <span class="selo-concluido">✦ Concluído</span>
+        </article>
+
+        <!-- CARD CURSO 07 -->
+        <article class="card-curso">
+          <div class="topo-card-curso">
+            <span class="instituicao-curso">SENAI • 2026</span>
+            <span class="carga-horaria">4h</span>
+          </div>
+          <h3 class="nome-curso">Ciclos de Retorno para a Economia Circular</h3>
+          <p class="resumo-curso">
+            Curso sobre Ciclos do Retorno na Economia Circular, abordando ciclos técnicos e biológicos, logística reversa no Brasil e pensamento sistêmico.
+          </p>
+          <span class="selo-concluido">✦ Concluído</span>
+        </article>
+
+        <!-- CARD CURSO 08 -->
+        <article class="card-curso">
+          <div class="topo-card-curso">
+            <span class="instituicao-curso">SENAI • 2026</span>
+            <span class="carga-horaria">4h</span>
+          </div>
+          <h3 class="nome-curso">Acelerando a Transição para a Economia Circular</h3>
+          <p class="resumo-curso">
+            Curso sobre fatores e motivadores da Economia Circular, abordando seus princípios, indutores de adoção pelas empresas e possibilidades de ação circular.
+          </p>
+          <span class="selo-concluido">✦ Concluído</span>
+        </article>
+
+        <!-- CARD CURSO 09 -->
+        <article class="card-curso">
+          <div class="topo-card-curso">
+            <span class="instituicao-curso">SENAI • 2026</span>
+            <span class="carga-horaria">4h</span>
+          </div>
+          <h3 class="nome-curso">Desvendando a Descarbonização</h3>
+          <p class="resumo-curso">
+            Curso sobre economia de baixo carbono e boas práticas empresariais voltadas à agenda de mudanças climáticas.
+          </p>
+          <span class="selo-concluido">✦ Concluído</span>
+        </article>
+
+      </div>
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Portfólio | Camile Tambolato</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FavIcon -->
+  <link rel="icon" type="image/png" href="/favicon_io/favicon-32x32.png">
+
+  <!-- Fontes do Google -->
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Courier+Prime:wght@400;700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Barra de Navegação -->
+  <header class="navbar-portfolio no-print">
+    <nav aria-label="Navegação principal">
+      <ul class="nav-lista">
+        <li><a href="projetos/projetos.html" class="nav-link">Projetos</a></li>
+        <li><a href="sobreMim/sobreMim.html" class="nav-link">Sobre Mim</a></li>
+        <li class="nav-divisor" aria-hidden="true">✦</li>
+        <li>
+          <a href="https://github.com/camiletambolato" target="_blank" rel="noopener noreferrer" class="nav-link">
+            GitHub
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/camile-tambolato-89aa26453/" target="_blank" rel="noopener noreferrer" class="nav-link">
+            LinkedIn
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Renda branca no rodapé da tela -->
+  <div class="renda-inferior"></div>
+
+  <!-- Caderno marrom principal -->
+  <main class="capa-marrom">
+
+    <!-- Lado Esquerdo: Papel rendado + 3 fotos + lacinho -->
+    <div class="grupo-fotos">
+      <img src="imagens/papel-rendado.png" alt="Papel rendado" class="papel-rendado">
+
+      <!-- Tira com as 3 fotos -->
+      <div class="tira-fotos">
+        <img src="imagens/foto1.png" alt="Foto 1">
+        <img src="imagens/foto2.png" alt="Foto 2">
+        <img src="imagens/foto3.png" alt="Foto 3">
+      </div>
+
+      <img src="imagens/lacinho.png" alt="Lacinho rosa" class="lacinho">
+    </div>
+
+    <!-- Centro: Seu Nome e Área -->
+    <div class="textos-capa">
+      <div class="primeiro-nome">CAMILE</div>
+      <h1 class="sobrenome">Tambolato</h1>
+      <p class="subtitulo">PORTFÓLIO</p>
+    </div>
+
+    <!-- Elásticos horizontais -->
+    <div class="elastico-rosa"></div>
+    <div class="elastico-marrom"></div>
+
+    <!-- Pingentes que funcionam como botões/links -->
+    <a href="https://github.com/camiletambolato" target="_blank" rel="noopener noreferrer" class="pingente p1" title="Github">
+      <img src="imagens/pingente-coracoes.png" alt="Github">
+    </a>
+
+    <a href="https://www.linkedin.com/in/camile-tambolato-89aa26453/" target="_blank" rel="noopener noreferrer" class="pingente p2" title="LinkedIn">
+      <img src="imagens/pingente-inicial.png" alt="LinkedIn">
+    </a>
+
+    <a href="projetos/projetos.html" class="pingente p3" title="Projetos">
+      <img src="imagens/pingente-trevo.png" alt="Projetos">
+    </a>
+
+    <a href="sobreMim/sobreMim.html" class="pingente p4" title="Sobre Mim">
+      <img src="imagens/pingente-coracao-dourado.png" alt="Sobre Mim">
+    </a>
+
+    <!-- Objetos decorativos em PNG transparente -->
+    <img src="imagens/clipe.png" alt="Clipe metálico" class="clipe">
+    <img src="imagens/caneta.png" alt="Caneta rosa" class="caneta">
+    <img src="imagens/fone.png" alt="Fone de ouvido" class="fone">
+
+  </main>
+
+  <section id="sobre" class="fundo-amarelo-secao">
+    <article class="folha-papel">
+      <span class="titulo-cursivo">Oi,</span>
+      <h2 class="titulo-impresso">EU SOU A CAMILE</h2>
+
+      <p class="texto-maquina">
+        Tenho 17 anos, estou no 2.º ano do EM e faço técnico em Desenvolvimento de Sistemas para experimentar a área e aprender na prática. Entre linhas de código, desenhos e projetos, este espaço guarda um pouco do que eu gosto de construir. Seja bem-vindo(a)!
+      </p>
+
+      <div class="botoes-scrapbook">
+        <a href="projetos/projetos.html" class="btn-etiqueta">VER PROJETOS</a>
+        <a href="sobreMim/sobreMim.html" class="btn-papel-rasgado">SOBRE MIM!</a>
+        <!-- Botão especial: em vez de só abrir uma página ou baixar arquivo pronto, ele reúne o portfólio inteiro para impressão/PDF -->
+        <button type="button" onclick="exportarPortfolioCompleto(event)" class="btn-selo-vinho">
+          Exportar portfólio ✦
+        </button>
+        <!-- O atributo "download" força o navegador a salvar o arquivo com um nome limpo e organizado para quem baixa -->
+        <a href="arquivos/c_v Camile.pdf" download="Curriculo-Camile-Tambolato.pdf" class="btn-etiqueta">
+          Baixar PDF ✦
+        </a>
+      </div>
+    </article>
+  </section>
+
+  <script>
+    async function exportarPortfolioCompleto(event) {
+      const botao = event && event.currentTarget ? event.currentTarget : document.querySelector(".btn-selo-vinho");
+      const textoOriginal = botao ? botao.textContent : "Exportar portfólio ✦";
+
+      if (botao) {
+        botao.disabled = true;
+        botao.textContent = "Gerando PDF...";
+      }
+
+      const paginas = [
+        "projetos/projetos.html",
+        "sobreMim/sobreMim.html"
+      ];
+
+      const areaImpressao = document.createElement("div");
+      areaImpressao.id = "area-print-extras";
+      document.body.appendChild(areaImpressao);
+
+      try {
+        for (const rota of paginas) {
+          const frame = document.createElement("iframe");
+          frame.className = "quadro-print-extra";
+          frame.src = rota;
+
+          await new Promise((resolve) => {
+            frame.addEventListener("load", resolve, { once: true });
+            frame.addEventListener("error", resolve, { once: true });
+            areaImpressao.appendChild(frame);
+          });
+
+          try {
+            const docInterno = frame.contentDocument || frame.contentWindow.document;
+            const winInterno = frame.contentWindow;
+
+            const estiloBody = winInterno.getComputedStyle(docInterno.body);
+            frame.style.backgroundColor = estiloBody.backgroundColor;
+            frame.style.backgroundImage = estiloBody.backgroundImage;
+            frame.style.backgroundSize = estiloBody.backgroundSize;
+            frame.style.backgroundRepeat = estiloBody.backgroundRepeat;
+
+            const estiloPrint = docInterno.createElement("style");
+            estiloPrint.textContent = `
+              @media print {
+                * {
+                  -webkit-print-color-adjust: exact !important;
+                  print-color-adjust: exact !important;
+                }
+              }
+            `;
+            docInterno.head.appendChild(estiloPrint);
+
+            const imgs = Array.from(docInterno.images || []);
+            await Promise.all(
+              imgs.map((img) => {
+                if (img.complete) return Promise.resolve();
+                return new Promise((r) => {
+                  img.addEventListener("load", r, { once: true });
+                  img.addEventListener("error", r, { once: true });
+                });
+              })
+            );
+
+            const alturaReal = Math.max(
+              docInterno.documentElement.scrollHeight,
+              docInterno.body.scrollHeight
+            );
+            if (alturaReal > 0) {
+              frame.style.height = alturaReal + 60 + "px";
+            }
+          } catch (_) {}
+        }
+
+        await new Promise((r) => setTimeout(r, 400));
+        window.print();
+      } finally {
+        areaImpressao.remove();
+        if (botao) {
+          botao.disabled = false;
+          botao.textContent = textoOriginal;
+        }
+      }
+    }
+  </script>
+
+</body>
+</html>

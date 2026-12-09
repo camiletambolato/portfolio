@@ -1,0 +1,659 @@
+/* ============================================================
+   PÁGINA DE PROJETOS - FICHÁRIO COM ABAS VERTICAIS SOBREPOSTAS
+   ============================================================ */
+.container-projetos {
+  position: relative;
+  z-index: 2;
+  width: 1120px;
+  max-width: 95vw;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+
+  /* Quadro de papel creme com borda sólida externa e contorno pontilhado interno */
+  background-color: #fbf6ee;
+  background-image: linear-gradient(180deg, #fcf8f2 0%, #f4ead8 100%);
+  padding: 28px 32px;
+  border-radius: 22px;
+  border: 2px solid #d5c4b0;
+  outline: 1px dashed #b89f87;
+  outline-offset: -8px;
+  box-shadow: 0 22px 45px rgba(43, 29, 22, 0.35);
+}
+
+/* Observação: em CSS o seletor universal é "*" (aqui está "-"), mas o bloco base zera margens e espaçamentos */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+  padding: 60px 0 120px;
+  overflow-x: hidden;
+  font-family: 'Montserrat', sans-serif;
+  position: relative;
+
+  background-color: #91a9c0;
+  background-image: url('/imagens/fundo-jeans.png');
+  background-size: cover;
+  background-position: center;
+}
+
+
+/* Topo com botão de retorno */
+.topo-projetos {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn-voltar-capa {
+  display: inline-block;
+  padding: 9px 18px;
+  background-color: #2b1d16;
+  color: #f6eedc;
+  font-family: 'Courier Prime', monospace;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 6px;
+  box-shadow: 0 6px 14px rgba(43, 29, 22, 0.3);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-voltar-capa:hover {
+  background-color: #463126;
+  transform: translateX(-3px);
+}
+
+.etiqueta-arquivo {
+  padding: 7px 14px;
+  background-color: #fbf6ee;
+  color: #7a2e32;
+  font-family: 'Courier Prime', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  border: 1px solid #c9b7a2;
+  outline: 1px dashed #b89f87;
+  outline-offset: -4px;
+  border-radius: 4px;
+  box-shadow: 0 4px 10px rgba(43, 29, 22, 0.18);
+}
+
+/* Introdução dentro do quadro creme */
+.introducao-projetos {
+  padding: 6px 8px 14px;
+  border-bottom: 1px dashed #c9b7a2;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.titulo-intro {
+  font-family: 'Alex Brush', cursive;
+  font-size: 46px;
+  font-weight: 400;
+  line-height: 1;
+  color: #7a2e32;
+}
+
+.texto-intro {
+  font-family: 'Courier Prime', monospace;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: #2b1d16;
+  max-width: 780px;
+}
+
+.texto-intro strong {
+  color: #7a2e32;
+}
+
+/* ============================================================
+   ESTRUTURA DO FICHÁRIO HORIZONTAL (INSPIRAÇÃO DA REFERÊNCIA)
+   ============================================================ */
+.fichario-container {
+  display: flex;
+  align-items: stretch;
+  height: 570px;
+  border-radius: 18px;
+  overflow: hidden;
+  background-color: #2b1d16;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.45);
+}
+
+/* Lombada / Capa esquerda do fichário */
+.capa-fichario {
+  position: relative;
+  width: 145px;
+  flex-shrink: 0;
+  background-color: #eedbe3;
+  /* Combina linhas finas repetidas com degradê diagonal para imitar textura de capa */
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(43, 29, 22, 0.03) 0px,
+      rgba(43, 29, 22, 0.03) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    linear-gradient(135deg, #f3e3ea 0%, #dfc4d0 100%);
+  border-right: 1px solid rgba(43, 29, 22, 0.15);
+  box-shadow: 6px 0 18px rgba(0, 0, 0, 0.25);
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 10px;
+}
+
+.marca-canto {
+  font-family: 'Alex Brush', cursive;
+  font-size: 30px;
+  color: #2b1d16;
+}
+
+/* Gira o título vertical para leitura de baixo para cima como na lombada de um caderno */
+.titulo-vertical-capa {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cursivo-grande {
+  font-family: 'Alex Brush', cursive;
+  font-size: 56px;
+  line-height: 0.9;
+  color: #2b1d16;
+}
+
+.sub-vertical {
+  font-family: 'Courier Prime', monospace;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #7a2e32;
+  font-weight: 700;
+}
+
+.dica-clique {
+  font-family: 'Courier Prime', monospace;
+  font-size: 10px;
+  color: #6e5a4f;
+  text-align: center;
+}
+
+/* ============================================================
+   PASTAS SOBREPOSTAS E SEPARADORES ARREDONDADOS
+   ============================================================ */
+/* Por padrão, cada pasta fica estreita mostrando apenas a aba lateral, com transição elástica suave */
+.pasta-aba {
+  position: relative;
+  display: flex;
+  width: 56px;
+  flex-shrink: 0;
+  transition: flex 0.45s cubic-bezier(0.25, 0.8, 0.25, 1), width 0.45s cubic-bezier(0.25, 0.8, 0.25, 1);
+  box-shadow: -6px 0 16px rgba(43, 29, 22, 0.22);
+  overflow: hidden;
+}
+
+/* Quando marcada como aberta, expande para ocupar o espaço restante do fichário */
+.pasta-aba.aberta {
+  flex: 1;
+  width: auto;
+}
+
+/* Paleta harmonizada com o seu portfólio (rosa pastel, creme, azul ganga) */
+.tom-rosa-claro {
+  background-color: #f3e4eb;
+  background-image: linear-gradient(180deg, #f6eaef 0%, #ead3de 100%);
+}
+
+.tom-creme {
+  background-color: #f5edd6;
+  background-image: linear-gradient(180deg, #f8f2e1 0%, #ece0bf 100%);
+}
+
+.tom-azul-suave {
+  background-color: #dde5ed;
+  background-image: linear-gradient(180deg, #e6edf3 0%, #cfdbe6 100%);
+}
+
+.tom-rosa-medio {
+  background-color: #ebd3de;
+  background-image: linear-gradient(180deg, #f0dce5 0%, #dfc0ce 100%);
+}
+
+.tom-bege {
+  background-color: #efe6d5;
+  background-image: linear-gradient(180deg, #f4ede0 0%, #e4d7be 100%);
+}
+
+/* Orelha vertical do separador (como na imagem de referência) */
+.orelha-aba {
+  position: relative;
+  width: 56px;
+  flex-shrink: 0;
+  background: transparent;
+  border: none;
+  border-right: 1px dashed rgba(43, 29, 22, 0.18);
+  cursor: pointer;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 34px;
+  transition: background-color 0.2s ease;
+}
+
+.orelha-aba:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* Etiqueta vertical arredondada que muda de cor quando a pasta correspondente está ativa */
+.texto-orelha {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  background-color: #fbf8f3;
+  color: #2b1d16;
+  font-family: 'Courier Prime', monospace;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 14px 7px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(43, 29, 22, 0.16);
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.pasta-aba.aberta .texto-orelha {
+  background-color: #7a2e32;
+  color: #f6eedc;
+}
+
+/* Desalinha a altura inicial de cada aba para dar o efeito escalonado de fichário real */
+.pasta-aba[data-pasta="1"] .orelha-aba { padding-top: 28px; }
+.pasta-aba[data-pasta="2"] .orelha-aba { padding-top: 76px; }
+.pasta-aba[data-pasta="3"] .orelha-aba { padding-top: 42px; }
+.pasta-aba[data-pasta="4"] .orelha-aba { padding-top: 92px; }
+.pasta-aba[data-pasta="5"] .orelha-aba { padding-top: 58px; }
+
+/* ============================================================
+   CONTEÚDO INTERNO DE CADA PROJETO (QUANDO A PASTA ABRE)
+   ============================================================ */
+/* Mantém o conteúdo interno invisível e sem clique enquanto a pasta está recolhida */
+.conteudo-pasta {
+  flex: 1;
+  min-width: 340px;
+  padding: 32px 34px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease 0.12s;
+}
+
+.pasta-aba.aberta .conteudo-pasta {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.cabecalho-projeto {
+  margin-bottom: 14px;
+}
+
+.tag-categoria {
+  display: inline-block;
+  padding: 4px 10px;
+  background-color: #2b1d16;
+  color: #f0c2d8;
+  font-family: 'Courier Prime', monospace;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.nome-projeto {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #7a2e32;
+}
+
+/* Moldura da imagem do projeto */
+.previa-projeto {
+  position: relative;
+  width: 100%;
+  height: 245px;
+  background-color: #fbf8f1;
+  border: 2px solid #2b1d16;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 4px 8px 18px rgba(43, 29, 22, 0.18);
+  margin-bottom: 16px;
+}
+
+.previa-projeto img {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.placeholder-previa {
+  position: absolute;
+  z-index: 1;
+  font-family: 'Courier Prime', monospace;
+  font-size: 12px;
+  color: #6e5a4f;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.descricao-projeto {
+  font-family: 'Courier Prime', monospace;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: #2b1d16;
+  margin-bottom: 18px;
+}
+
+.rodape-projeto {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed #b89f87;
+}
+
+.tecnologias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tecnologias span {
+  padding: 4px 10px;
+  background-color: #fbf6ee;
+  color: #2b1d16;
+  font-family: 'Courier Prime', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  border: 1px solid #c9b7a2;
+  border-radius: 3px;
+}
+
+.btn-ver-projeto {
+  display: inline-block;
+  padding: 10px 18px;
+  background-color: #7a2e32;
+  color: #f6eedc;
+  font-family: 'Courier Prime', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(122, 46, 50, 0.25);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-ver-projeto:hover {
+  background-color: #91383d;
+  transform: translateY(-2px);
+}
+
+/* ============================================================
+   RESPONSIVO PARA CELULAR
+   ============================================================ */
+/* Em telas menores, o fichário vira uma pilha vertical com abas horizontais em vez de colunas laterais */
+@media (max-width: 860px) {
+  .fichario-container {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .capa-fichario {
+    width: 100%;
+    flex-direction: row;
+    padding: 18px 20px;
+  }
+
+  .titulo-vertical-capa {
+    writing-mode: horizontal-tb;
+    transform: none;
+  }
+
+  .cursivo-grande {
+    font-size: 38px;
+  }
+
+  .pasta-aba {
+    width: 100%;
+    flex-direction: column;
+    box-shadow: 0 -4px 12px rgba(43, 29, 22, 0.15);
+  }
+
+  .orelha-aba {
+    width: 100%;
+    padding: 12px 18px !important;
+    justify-content: flex-start;
+    border-right: none;
+    border-bottom: 1px dashed rgba(43, 29, 22, 0.18);
+  }
+
+  .texto-orelha {
+    writing-mode: horizontal-tb;
+    transform: none;
+    padding: 6px 14px;
+  }
+
+  .conteudo-pasta {
+    display: none;
+    min-width: 100%;
+    padding: 22px 20px;
+  }
+
+  .pasta-aba.aberta .conteudo-pasta {
+    display: flex;
+    opacity: 1;
+  }
+}
+
+/* ============================================================
+   QUADRO DE CURSOS COMPLEMENTARES
+   ============================================================ */
+.quadro-cursos {
+  position: relative;
+  margin-top: 3.5rem;
+  margin-bottom: 4rem;
+  padding: 2.5rem 2rem;
+  background-color: #fdf8f5;
+  border: 1.5px dashed #dd9dc0;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(92, 64, 51, 0.08);
+}
+
+/* Faixa superior com bordas pontilhadas imitando uma tira de fita adesiva */
+.fita-decorativa {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-1.5deg);
+  width: 130px;
+  height: 28px;
+  background-color: rgba(244, 167, 187, 0.55);
+  border-left: 2px dotted rgba(255, 255, 255, 0.7);
+  border-right: 2px dotted rgba(255, 255, 255, 0.7);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.cabecalho-cursos {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.subtitulo-cursos {
+  display: block;
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  color: #9e6b7b;
+  margin-bottom: 0.25rem;
+}
+
+.titulo-cursos {
+  font-family: 'Alex Brush', cursive;
+  font-size: 2.8rem;
+  font-weight: 400;
+  color: #5c3a3a;
+  margin: 0;
+  line-height: 1.1;
+}
+
+/* Grade automática que ajusta o número de colunas conforme a largura disponível na tela */
+.grade-cursos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.card-curso {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #ffffff;
+  border: 1px solid #f4a7bb;
+  border-radius: 10px;
+  padding: 1.4rem;
+  box-shadow: 3px 4px 0px #f8e9ea;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-curso:hover {
+  transform: translateY(-4px);
+  box-shadow: 5px 7px 0px #f4a7bb;
+}
+
+.topo-card-curso {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.78rem;
+}
+
+.instituicao-curso {
+  color: #8c5a68;
+  font-weight: 700;
+}
+
+.carga-horaria {
+  background-color: #f8e9ea;
+  color: #7a4956;
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+
+.nome-curso {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #4a3232;
+  margin: 0 0 0.6rem 0;
+}
+
+.resumo-curso {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: #6b5353;
+  margin: 0 0 1.2rem 0;
+  flex-grow: 1;
+}
+
+.selo-concluido {
+  align-self: flex-start;
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.78rem;
+  color: #9e5a6e;
+  background-color: #fdf2f5;
+  border: 1px solid #f4a7bb;
+  padding: 3px 10px;
+  border-radius: 6px;
+}
+
+/* Na impressão/PDF, desfaz o efeito de abas sobrepostas para expor todos os projetos abertos */
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .topo-projetos,
+  .dica-clique {
+    display: none !important;
+  }
+
+  .fichario-container {
+    display: flex !important;
+    flex-direction: column !important;
+    height: auto !important;
+    gap: 20px !important;
+  }
+
+  .capa-fichario {
+    display: none !important;
+  }
+
+  .pasta-aba,
+  .pasta-aba.aberta {
+    position: static !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    transform: none !important;
+    opacity: 1 !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .pasta-aba .conteudo-pasta {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+
+  .card-curso {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

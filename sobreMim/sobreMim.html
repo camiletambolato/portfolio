@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre Mim | Camile Tambolato</title>
+  <link rel="stylesheet" href="/sobreMim/sobreMim.css">
+  <link rel="stylesheet" href="/sobreMim/sobreMim.css">
+  <!-- FavIcon -->
+  <link rel="icon" type="image/png" href="/favicon_io/favicon-32x32.png">
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Courier+Prime:wght@400;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Renda branca no rodapé da tela -->
+  <div class="renda-inferior"></div>
+
+  <main class="container-sobre">
+
+    <!-- Topo com botão de voltar e apresentação -->
+    <header class="cabecalho-sobre">
+      <a href="/index.html" class="btn-voltar">← Voltar para a Capa</a>
+
+      <div class="bloco-bio">
+        <span class="titulo-cursivo">Sobre mim,</span>
+        <h1 class="titulo-impresso">CAMILE TAMBOLATO</h1>
+        <p class="texto-maquina">
+          Um pedacinho das histórias, mundos e trilhas sonoras que me acompanham e inspiram o que eu crio. Clique em qualquer TV, livro na cesta ou capa no disco para ler mais no quadro abaixo.
+        </p>
+      </div>
+    </header>
+
+    <!-- ============================================================
+         3 COLUNAS COM TOPO PADRONIZADO E COLAGENS FIÉIS ÀS REFERÊNCIAS
+         ============================================================ -->
+    <section class="grade-tres-colunas">
+
+      <!-- ==========================================================
+           COLUNA 1: FILMES & SÉRIES (TVs Retrô em Colagem)
+           ========================================================== -->
+      <div class="coluna-aba">
+        <div class="topo-coluna-padrao">
+          <span class="etiqueta-aba">01 • TELA</span>
+          <h2 class="titulo-coluna">Filmes &amp; Séries</h2>
+          <p class="sub-coluna">fav watches</p>
+        </div>
+
+        <div class="palco-colagem palco-tvs">
+          <span class="adesivo-cozy">#cozy!!</span>
+
+          <!-- TV 1 -->
+          <!-- Atributos personalizados (data-*): cada item guarda dentro de si categoria, título, imagem,
+               descrição e até o formato da moldura ("tv"), evitando criar 16 blocos separados na página -->
+          <button type="button" class="item-card tv-card tv-1 ativo"
+            data-categoria="Filmes & Séries"
+            data-titulo="A Viagem de Chihiro"
+            data-subtitulo="Animação • Studio Ghibli"
+            data-imagem="/imagens/chihiro.jpg"
+            data-proporcao="tv"
+            data-descricao="Uma jornada mágica e nostálgica sobre amadurecimento, coragem e identidade em um mundo espiritual cheio de detalhes inesquecíveis.">
+            <!-- Objeto ilustrado no próprio layout: TV retrô montada com tela, botões (dials) e grade -->
+            <div class="tv-retro">
+              <div class="tv-tela">
+                <img src="/imagens/chihiro.jpg" alt="A Viagem de Chihiro" onerror="this.style.display='none'">
+              </div>
+              <div class="tv-painel">
+                <span class="dial"></span>
+                <span class="dial"></span>
+                <span class="grade"></span>
+              </div>
+            </div>
+            <span class="tag-filme">A Viagem de Chihiro</span>
+          </button>
+
+          <!-- TV 2 -->
+          <button type="button" class="item-card tv-card tv-2"
+            data-categoria="Filmes & Séries"
+            data-titulo="Castelo Animado"
+            data-subtitulo="Animação • Studio Ghibli"
+            data-imagem="/imagens/casteloAnimado.jpg"
+            data-proporcao="tv"
+            data-descricao="Romance, magia e estética acolhedora em cada cena — desde o fogo falante Calcifer até as paisagens que parecem pinturas.">
+            <div class="tv-retro">
+              <div class="tv-tela">
+                <img src="/imagens/casteloAnimado.jpg" alt="Castelo Animado" onerror="this.style.display='none'">
+              </div>
+              <div class="tv-painel">
+                <span class="dial"></span>
+                <span class="dial"></span>
+                <span class="grade"></span>
+              </div>
+            </div>
+            <span class="tag-filme">Castelo Animado</span>
+          </button>
+
+          <!-- TV 3 -->
+          <button type="button" class="item-card tv-card tv-3"
+            data-categoria="Filmes & Séries"
+            data-titulo="Alice in Borderland"
+            data-subtitulo="Série • Suspense / Ficção"
+            data-imagem="/imagens/AiB.jpg"
+            data-proporcao="tv"
+            data-descricao="Jogos psicológicos intensos em uma Tóquio vazia, com reviravoltas constantes e personagens que evoluem sob pressão extrema.">
+            <div class="tv-retro">
+              <div class="tv-tela">
+                <img src="/imagens/AiB.jpg" alt="Alice in Borderland" onerror="this.style.display='none'">
+              </div>
+              <div class="tv-painel">
+                <span class="dial"></span>
+                <span class="dial"></span>
+                <span class="grade"></span>
+              </div>
+            </div>
+            <span class="tag-filme">Alice in Borderland</span>
+          </button>
+
+          <!-- TV 4 -->
+          <button type="button" class="item-card tv-card tv-4"
+            data-categoria="Filmes & Séries"
+            data-titulo="All of Us are Dead"
+            data-subtitulo="Série • Drama / Sobrevivência"
+            data-imagem="/imagens/allofus.jpg"
+            data-proporcao="tv"
+            data-descricao="Tensão do começo ao fim misturada com laços de amizade e escolhas difíceis dentro de uma escola cercada.">
+            <div class="tv-retro">
+              <div class="tv-tela">
+                <img src="/imagens/allofus.jpg" alt="All of Us are Dead" onerror="this.style.display='none'">
+              </div>
+              <div class="tv-painel">
+                <span class="dial"></span>
+                <span class="dial"></span>
+                <span class="grade"></span>
+              </div>
+            </div>
+            <span class="tag-filme">All of Us are Dead</span>
+          </button>
+
+          <!-- TV 5 -->
+          <button type="button" class="item-card tv-card tv-5"
+            data-categoria="Filmes & Séries"
+            data-titulo="A Substância"
+            data-subtitulo="Filme • Terror Psicológico / Sátira"
+            data-imagem="/imagens/substancia.jpg"
+            data-proporcao="tv"
+            data-descricao="Estética visual marcante, crítica ácida à obsessão pela perfeição e uma direção hipnotizante do início ao desfecho.">
+            <div class="tv-retro">
+              <div class="tv-tela">
+                <img src="/imagens/substancia.jpg" alt="A Substância" onerror="this.style.display='none'">
+              </div>
+              <div class="tv-painel">
+                <span class="dial"></span>
+                <span class="dial"></span>
+                <span class="grade"></span>
+              </div>
+            </div>
+            <span class="tag-filme">A Substância</span>
+          </button>
+
+          <p class="rodape-colagem">☆ clique em uma TV para assistir aos detalhes</p>
+        </div>
+      </div>
+
+      <!-- ==========================================================
+           COLUNA 2: LIVROS FAVORITOS (Cesta Aramada com Livros)
+           ========================================================== -->
+      <div class="coluna-aba">
+        <div class="topo-coluna-padrao">
+          <span class="etiqueta-aba">02 • LEITURA</span>
+          <h2 class="titulo-coluna">Livros Favoritos</h2>
+          <p class="sub-coluna">version: books</p>
+        </div>
+
+        <div class="palco-colagem palco-cesta">
+          <!-- Cenário ilustrado: cesta aramada em camadas (alças, grades traseiras, livros no meio e borda frontal) -->
+          <div class="cesta-aramada">
+            <div class="cesta-alca-esq"></div>
+            <div class="cesta-alca-dir"></div>
+            <div class="cesta-grades"></div>
+
+            <!-- Livro 01 -->
+            <button type="button" class="item-card livro-cesta lv-1"
+              data-categoria="Livros"
+              data-titulo="Amêndoas"
+              data-subtitulo="Won-pyung Sohn"
+              data-imagem="/imagens/amendoas.jpg"
+              data-proporcao="livro"
+              data-descricao="Uma história sensível e tocante sobre empatia, conexão humana e como enxergar o mundo quando sentir emoções parece difícil.">
+              <span class="badge-num">01</span>
+              <div class="livro-capa">
+                <img src="/imagens/amendoas.jpg" alt="Amêndoas" onerror="this.style.display='none'">
+                <!-- Caso a capa do livro não carregue, exibe o título escrito como "capa reserva" -->
+                <span class="livro-fallback">Amêndoas</span>
+              </div>
+            </button>
+
+            <!-- Livro 02 -->
+            <button type="button" class="item-card livro-cesta lv-2"
+              data-categoria="Livros"
+              data-titulo="O Garoto do Cachecol Vermelho"
+              data-subtitulo="Ana Beatriz Brandão"
+              data-imagem="/imagens/cachecol.jpg"
+              data-proporcao="livro"
+              data-descricao="Emocionante e envolvente, sobre segundas chances, arte e a forma como certas pessoas transformam nossa maneira de viver.">
+              <span class="badge-num">02</span>
+              <div class="livro-capa">
+                <img src="/imagens/cachecol.jpg" alt="O Garoto do Cachecol Vermelho" onerror="this.style.display='none'">
+                <span class="livro-fallback">O Garoto do Cachecol Vermelho</span>
+              </div>
+            </button>
+
+            <!-- Livro 03 -->
+            <button type="button" class="item-card livro-cesta lv-3"
+              data-categoria="Livros"
+              data-titulo="Harry Potter e o Enigma do Príncipe"
+              data-subtitulo="J.K. Rowling"
+              data-imagem="/imagens/hp6.jpg"
+              data-proporcao="livro"
+              data-descricao="Meu favorito da saga: mergulha nas memórias do passado, aprofunda os mistérios e prepara o terreno para o desfecho da história.">
+              <span class="badge-num">03</span>
+              <div class="livro-capa">
+                <img src="/imagens/hp6.jpg" alt="Harry Potter e o Enigma do Príncipe" onerror="this.style.display='none'">
+                <span class="livro-fallback">Harry Potter 6</span>
+              </div>
+            </button>
+
+            <!-- Livro 04 -->
+            <button type="button" class="item-card livro-cesta lv-4"
+              data-categoria="Livros"
+              data-titulo="Caraval"
+              data-subtitulo="Stephanie Garber"
+              data-imagem="/imagens/caraval.jpg"
+              data-proporcao="livro"
+              data-descricao="Um universo vibrante onde nada é exatamente o que parece, cheio de ilusões, mistérios e uma atmosfera de espetáculo encantado.">
+              <span class="badge-num">04</span>
+              <div class="livro-capa">
+                <img src="/imagens/caraval.jpg" alt="Caraval" onerror="this.style.display='none'">
+                <span class="livro-fallback">Caraval</span>
+              </div>
+            </button>
+
+            <!-- Livro 05 -->
+            <button type="button" class="item-card livro-cesta lv-5"
+              data-categoria="Livros"
+              data-titulo="A Inconveniente Loja de Conveniência"
+              data-subtitulo="Kim Ho-yeon"
+              data-imagem="/imagens/loja.jpg"
+              data-proporcao="livro"
+              data-descricao="Leitura acolhedora que mostra como pequenos gestos cotidianos e conversas sinceras podem mudar a vida de desconhecidos.">
+              <span class="badge-num">05</span>
+              <div class="livro-capa">
+                <img src="/imagens/loja.jpg" alt="A Inconveniente Loja de Conveniência" onerror="this.style.display='none'">
+                <span class="livro-fallback">Loja de Conveniência</span>
+              </div>
+            </button>
+
+            <!-- Livro 06 -->
+            <button type="button" class="item-card livro-cesta lv-6"
+              data-categoria="Livros"
+              data-titulo="Castelo Animado"
+              data-subtitulo="Diana Wynne Jones"
+              data-imagem="/imagens/castelo-livro.png"
+              data-proporcao="livro"
+              data-descricao="O livro que deu origem à animação, com diálogos afiados, humor encantador e ainda mais camadas mágicas na história de Sophie e Howl.">
+              <span class="badge-num">06</span>
+              <div class="livro-capa">
+                <img src="/imagens/castelo-livro.png" alt="Castelo Animado" onerror="this.style.display='none'">
+                <span class="livro-fallback">Castelo Animado</span>
+              </div>
+            </button>
+
+            <div class="cesta-borda-frente"></div>
+          </div>
+
+          <p class="indice-livros">
+            01: Amêndoas; 02: O Garoto do Cachecol Vermelho; 03: HP e o Enigma do Príncipe; 04: Caraval; 05: A Inconveniente Loja de Conveniência; 06: Castelo Animado
+          </p>
+        </div>
+      </div>
+
+      <!-- ==========================================================
+           COLUNA 3: MÚSICAS FAVORITAS (Disco de Vinil com Álbuns)
+           ========================================================== -->
+      <div class="coluna-aba">
+        <div class="topo-coluna-padrao">
+          <span class="etiqueta-aba">03 • PLAYLIST</span>
+          <h2 class="titulo-coluna">Músicas Favoritas</h2>
+          <p class="sub-coluna">what i listen to</p>
+        </div>
+
+        <div class="palco-colagem palco-vinil">
+          
+
+          <!-- Disco de vinil construído com sulcos, rótulo central e furo, servindo de base para as capas clicáveis -->
+          <div class="vinil-gigante">
+            <div class="vinil-sulcos"></div>
+            <div class="vinil-miolo">
+              <span class="vinil-furo"></span>
+            </div>
+
+            <!-- Álbum 1 -->
+            <button type="button" class="item-card album-vinil al-1"
+              data-categoria="Músicas"
+              data-titulo="Lovesick Girls"
+              data-subtitulo="BLACKPINK • THE ALBUM"
+              data-imagem="/imagens/lovesick.jpg"
+              data-proporcao="album"
+              data-descricao="Energia nostálgica e refrão marcante que mistura melancolia com força — impossível ouvir sem cantar junto.">
+              <div class="album-capa borda-rosa">
+                <img src="/imagens/lovesick.jpg" alt="Lovesick Girls" onerror="this.style.display='none'">
+              </div>
+              <span class="etiqueta-musica">Lovesick Girls</span>
+            </button>
+
+            <!-- Álbum 2 -->
+            <button type="button" class="item-card album-vinil al-2"
+              data-categoria="Músicas"
+              data-titulo="Life Goes On"
+              data-subtitulo="BTS • BE"
+              data-imagem="/imagens/lifeGoesOn.jpg"
+              data-proporcao="album"
+              data-descricao="Uma música reconfortante como um abraço em dias nublados, lembrando que mesmo quando tudo parece parar, a vida continua.">
+              <div class="album-capa borda-azul">
+                <img src="/imagens/lifeGoesOn.jpg" alt="Life Goes On" onerror="this.style.display='none'">
+              </div>
+              <span class="etiqueta-musica">Life Goes On</span>
+            </button>
+
+            <!-- Álbum 3 -->
+            <button type="button" class="item-card album-vinil al-3"
+              data-categoria="Músicas"
+              data-titulo="One Last Time"
+              data-subtitulo="Ariana Grande • My Everything"
+              data-imagem="/imagens/onelasttime.jpg"
+              data-proporcao="album"
+              data-descricao="Batida envolvente e vocais intensos que trazem aquela sensação cinematográfica de fim de tarde.">
+              <div class="album-capa borda-creme">
+                <img src="/imagens/onelasttime.jpg" alt="One Last Time" onerror="this.style.display='none'">
+              </div>
+              <span class="etiqueta-musica">One Last Time</span>
+            </button>
+
+            <!-- Álbum 4 -->
+            <button type="button" class="item-card album-vinil al-4"
+              data-categoria="Músicas"
+              data-titulo="Social Path"
+              data-subtitulo="Stray Kids (feat. LiSA)"
+              data-imagem="/imagens/socialpath.jpg"
+              data-proporcao="album"
+              data-descricao="Intensidade pura sobre persistir nos próprios sonhos e seguir o próprio caminho apesar dos obstáculos.">
+              <div class="album-capa borda-vinho">
+                <img src="/imagens/socialpath.jpg" alt="Social Path" onerror="this.style.display='none'">
+              </div>
+              <span class="etiqueta-musica">Social Path</span>
+            </button>
+
+            <!-- Álbum 5 -->
+            <button type="button" class="item-card album-vinil al-5"
+              data-categoria="Músicas"
+              data-titulo="Petals"
+              data-subtitulo="Favorita da Playlist"
+              data-imagem="/imagens/petals.jpg"
+              data-proporcao="album"
+              data-descricao="Melodia delicada e atmosférica, perfeita para momentos calmos de criação, leitura ou reflexão.">
+              <div class="album-capa borda-rosa">
+                <img src="/imagens/petals.jpg" alt="Petals" onerror="this.style.display='none'">
+              </div>
+              <span class="etiqueta-musica">Petals</span>
+            </button>
+          </div>
+
+          <p class="rodape-colagem">✳ no repeat • clique na capa</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ============================================================
+         QUADRO DE DETALHES EMBAIXO (ATUALIZADO AO CLICAR)
+         ============================================================ -->
+    <!-- Palco único dinâmico: recebe o conteúdo do item clicado sem recarregar a página -->
+    <section class="quadro-detalhes" id="quadroDetalhes" aria-live="polite">
+      <div class="detalhes-midia proporcao-tv" id="detalhesMidia">
+        <img id="detalhesImagem" src="imagens/filmes/chihiro.jpg" alt="A Viagem de Chihiro" onerror="this.style.display='none'">
+        <span class="placeholder-midia">Capa / Cena</span>
+      </div>
+
+      <div class="detalhes-conteudo">
+        <span class="detalhes-categoria" id="detalhesCategoria">Filmes &amp; Séries</span>
+        <h3 class="detalhes-titulo" id="detalhesTitulo">A Viagem de Chihiro</h3>
+        <p class="detalhes-subtitulo" id="detalhesSubtitulo">Animação • Studio Ghibli</p>
+        <p class="detalhes-texto" id="detalhesDescricao">
+          Uma jornada mágica e nostálgica sobre amadurecimento, coragem e identidade em um mundo espiritual cheio de detalhes inesquecíveis.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // Sistema unificado de leitura: funciona da mesma forma para TVs, livros e discos de vinil
+    const cards = document.querySelectorAll('.item-card');
+    const detalhesCategoria = document.getElementById('detalhesCategoria');
+    const detalhesTitulo = document.getElementById('detalhesTitulo');
+    const detalhesSubtitulo = document.getElementById('detalhesSubtitulo');
+    const detalhesDescricao = document.getElementById('detalhesDescricao');
+    const detalhesImagem = document.getElementById('detalhesImagem');
+    const detalhesMidia = document.getElementById('detalhesMidia');
+    const quadroDetalhes = document.getElementById('quadroDetalhes');
+
+    cards.forEach(card => {
+      card.addEventListener('click', () => {
+        // Destaca visualmente apenas o item selecionado no momento
+        cards.forEach(c => c.classList.remove('ativo'));
+        card.classList.add('ativo');
+
+        // Atualiza texto e imagem do painel inferior com os dados embutidos no item clicado
+        detalhesCategoria.textContent = card.dataset.categoria;
+        detalhesTitulo.textContent = card.dataset.titulo;
+        detalhesSubtitulo.textContent = card.dataset.subtitulo;
+        detalhesDescricao.textContent = card.dataset.descricao;
+
+        // Adapta automaticamente o formato da moldura conforme o tipo de mídia:
+        // tela horizontal para TV, capa vertical para livro e formato quadrado para álbum
+        detalhesMidia.className = 'detalhes-midia proporcao-' + card.dataset.proporcao;
+
+        detalhesImagem.style.display = 'block';
+        detalhesImagem.src = card.dataset.imagem;
+        detalhesImagem.alt = card.dataset.titulo;
+
+        // Truque de reinício de animação (reflow): força o navegador a reexecutar a transição
+        // suave toda vez que o usuário troca de item, mesmo em cliques seguidos
+        quadroDetalhes.classList.remove('animar-troca');
+        void quadroDetalhes.offsetWidth;
+        quadroDetalhes.classList.add('animar-troca');
+      });
+    });
+  </script>
+
+</body>
+</html>
