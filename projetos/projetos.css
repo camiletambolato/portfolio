@@ -657,3 +657,139 @@ body {
     page-break-inside: avoid;
   }
 }
+
+/* ===== JANELA DE HABILIDADES ===== */
+.janela-habilidades {
+  max-width: 1050px;
+  margin: 48px auto;
+  background-color: #fcf7ee;
+  border: 2px solid #5c3a28;
+  border-radius: 14px;
+  box-shadow: 6px 6px 0px #5c3a28;
+  overflow: hidden;
+}
+
+.barra-janela {
+  background-color: #ebd5c3;
+  border-bottom: 2px solid #5c3a28;
+  padding: 10px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.controles-janela {
+  display: flex;
+  gap: 7px;
+}
+
+.ponto-janela {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1.5px solid #5c3a28;
+  display: inline-block;
+}
+
+.ponto-rosa { background-color: #f4b8c8; }
+.ponto-amarelo { background-color: #f7df94; }
+.ponto-verde { background-color: #b8d8be; }
+
+.titulo-barra-janela {
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #4a2c1d;
+}
+
+.status-janela {
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.85rem;
+  color: #7a2339;
+  font-weight: 700;
+}
+
+.conteudo-janela {
+  padding: 28px 26px 32px;
+}
+
+.cabecalho-habilidades {
+  text-align: center;
+  margin-bottom: 26px;
+}
+
+.subtitulo-habilidades {
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.8rem;
+  letter-spacing: 1.5px;
+  color: #8c6249;
+  font-weight: 700;
+}
+
+.titulo-habilidades {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.6rem;
+  color: #4a2c1d;
+  margin: 4px 0 8px;
+}
+
+.descricao-habilidades {
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.95rem;
+  color: #5c3a28;
+  max-width: 640px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+.grade-categorias-habilidades {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.bloco-habilidade {
+  border: 1.5px dashed #8c6249;
+  border-radius: 10px;
+  padding: 18px;
+  transition: transform 0.2s ease;
+}
+
+.bloco-habilidade:hover {
+  transform: translateY(-3px);
+}
+
+.bloco-rosa { background-color: #fbe8ee; }
+.bloco-creme { background-color: #f9f0df; }
+.bloco-azul { background-color: #e8f1f5; }
+
+.titulo-bloco {
+  font-family: 'Courier Prime', monospace;
+  font-size: 1.05rem;
+  color: #4a2c1d;
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(92, 58, 40, 0.2);
+}
+
+.lista-etiquetas-skill {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.lista-etiquetas-skill li {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #4a2c1d;
+  background-color: #ffffff;
+  border: 1px solid #c9ad99;
+  border-radius: 999px;
+  padding: 5px 12px;
+  box-shadow: 1px 2px 0px rgba(92, 58, 40, 0.15);
+}
